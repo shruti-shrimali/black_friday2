@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=League+Gothic&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+.active{
+    color: #ff4955;
+   
+}
+li:hover{
+     color: #ff4955;
+    border-bottom: 1px solid #ff4955;
+    padding-bottom: 15px;
+}
+.font{
+     font-family: "Kaushan Script", cursive;
+}
+.font2{
+      font-family: "League Gothic", sans-serif;
+}
